@@ -312,7 +312,8 @@ if run:
 
     s.result = dict(phantom=phantom, n=s.n, f0=s.f0, rf=rf_n, sx=sx, sz=sz, src=src, t_sim=t_sim,
                     x=x_axis, z=z_axis, env=env, times=times, zoom=zoom, chosen=list(chosen), rows=rows)
-    label = (f"#{len(s.history) + 1} · {'points' if phantom == 'p1' else 'cyst'} · N={s.n} · {s.f0:g} MHz · "
+    s.run_count = s.get("run_count", 0) + 1
+    label = (f"#{s.run_count} ·{'points' if phantom == 'p1' else 'cyst'} · N={s.n} · {s.f0:g} MHz · "
              f"{s.angle}° · {'SNR ' + str(s.snr) + ' dB' if s.noise else 'no noise'}")
     for row in rows:
         s.history.append({"Run": label, **{k: (round(v, 4) if isinstance(v, float) else v) for k, v in row.items()}})

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+    <style>
+      .box  { fill: #ffffff; stroke: #c9c8c2; stroke-width: 1.2; }
+      .lib  { font-size: 10.5px; fill: #52514e; letter-spacing: .4px; }
+      .ttl  { font-size: 14px; font-weight: 600; fill: #0b0b0b; }
+      .txt  { font-size: 11.5px; fill: #52514e; }
+      .edge { stroke: #52514e; stroke-width: 1.4; fill: none; marker-end: url(#arr); }
+    </style>
+  </defs>
+  <rect width="980" height="300" rx="14" fill="#f9f9f7"/>
+
+  <!-- 1 phantoms -->
+  <rect class="box" x="20" y="40" width="160" height="96" rx="10"/>
+  <text class="lib" x="34" y="62">OUR CODE</text>
+  <text class="ttl" x="34" y="84">Phantoms</text>
+  <text class="txt" x="34" y="104">P1: 5 point targets</text>
+  <text class="txt" x="34" y="121">P2: cyst in speckle</text>
+
+  <!-- 2 simus -->
+  <rect class="box" x="215" y="40" width="160" height="96" rx="10"/>
+  <text class="lib" x="229" y="62">PYMUST</text>
+  <text class="ttl" x="229" y="84">simus</text>
+  <text class="txt" x="229" y="104">0° plane wave</text>
+  <text class="txt" x="229" y="121">64 / 128 elements</text>
+
+  <!-- 3 noise + iq -->
+  <rect class="box" x="410" y="40" width="160" height="96" rx="10"/>
+  <text class="lib" x="424" y="62">OUR CODE + PYMUST</text>
+  <text class="ttl" x="424" y="84">Noise, rf2iq</text>
+  <text class="txt" x="424" y="104">none or 20 dB SNR</text>
+  <text class="txt" x="424" y="121">I/Q demodulation</text>
+
+  <!-- 4 dasmtx -->
+  <rect class="box" x="605" y="40" width="160" height="96" rx="10"/>
+  <text class="lib" x="619" y="62">PYMUST</text>
+  <text class="ttl" x="619" y="84">dasmtx</text>
+  <text class="txt" x="619" y="104">delayed signal of</text>
+  <text class="txt" x="619" y="121">every element, pixel</text>
+
+  <!-- beamformers -->
+  <rect class="box" x="605" y="168" width="160" height="34" rx="8"/>
+  <rect x="605" y="168" width="5" height="34" rx="2" fill="#2a78d6"/>
+  <text class="ttl" x="620" y="190" style="font-size:12.5px">DAS rectangular</text>
+  <rect class="box" x="605" y="210" width="160" height="34" rx="8"/>
+  <rect x="605" y="210" width="5" height="34" rx="2" fill="#eb6834"/>
+  <text class="ttl" x="620" y="232" style="font-size:12.5px">DAS Hamming</text>
+  <rect class="box" x="605" y="252" width="160" height="34" rx="8"/>
+  <rect x="605" y="252" width="5" height="34" rx="2" fill="#1baf7a"/>
+  <text class="ttl" x="620" y="274" style="font-size:12.5px">MV (USTB Capon)</text>
+
+  <!-- 5 metrics -->
+  <rect class="box" x="800" y="150" width="160" height="136" rx="10"/>
+  <text class="lib" x="814" y="172">OUR CODE</text>
+  <text class="ttl" x="814" y="194">Metrics</text>
+  <text class="txt" x="814" y="214">FWHM, PSL (points)</text>
+  <text class="txt" x="814" y="231">CR, gCNR (cyst)</text>
+  <text class="txt" x="814" y="248">run time</text>
+  <text class="txt" x="814" y="268">mean ± std, 5 seeds</text>
+
+  <!-- edges -->
+  <path class="edge" d="M180,88 L213,88"/>
+  <path class="edge" d="M375,88 L408,88"/>
+  <path class="edge" d="M570,88 L603,88"/>
+  <path d="M685,136 L685,152" stroke="#52514e" stroke-width="1.4" fill="none"/>
+  <path class="edge" d="M585,185 L603,185" />
+  <path class="edge" d="M585,227 L603,227" />
+  <path class="edge" d="M585,269 L603,269" />
+  <path d="M685,152 L585,152 L585,269" stroke="#52514e" stroke-width="1.4" fill="none"/>
+  <path class="edge" d="M765,185 L798,200"/>
+  <path class="edge" d="M765,227 L798,218"/>
+  <path class="edge" d="M765,269 L798,250"/>
+
+  <text class="txt" x="20" y="200" style="font-size:12px;fill:#0b0b0b;font-weight:600">Same channel data</text>
+  <text class="txt" x="20" y="218">All three beamformers run on</text>
+  <text class="txt" x="20" y="235">identical delayed I/Q data, so any</text>
+  <text class="txt" x="20" y="252">difference comes from the weights.</text>
+</svg>
