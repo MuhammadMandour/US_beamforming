@@ -14,6 +14,17 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+## Interactive simulator
+
+```powershell
+.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+This opens http://localhost:8501. On the page you can:
+- Choose the phantom, the number of elements, f0, the plane-wave angle, the scatterer density, the noise level and the MV settings.
+- Press **Run simulation** to see the images from each beamformer side by side, with CR, gCNR, FWHM, PSL and run time.
+- Use the other tabs for point profiles and for the raw phantom and RF data.
+
 ## Run order
 
 | Step | Command | Time (this PC) |
