@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+# generated outputs (re-create with the scripts)
+data/
+results/
+figures/
+*.log

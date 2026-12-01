@@ -1,0 +1,7 @@
+pymust==0.1.9
+ustb==0.2.0
+pyuff-ustb==3.0.0
+numpy
+scipy
+matplotlib
+tqdm
